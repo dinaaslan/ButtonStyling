@@ -1,0 +1,28 @@
+.first{
+    color:#2ba6a7;
+    border-color: #2ba6a7;
+    border-radius: 30px;
+    font-size: 20px;
+    width: 200px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.second{
+    color:white;
+    background-color: #00d1b2;
+    border-color: #00d1b2;
+    border-radius: 50%;
+    font-size: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.third{
+    color:white;
+    border-color: rgb(7, 7, 7);
+    background-color: #2b78e4;
+    font-size: 20px;
+    box-shadow: 4px 4px 0px black;
+    cursor: pointer;
+}
